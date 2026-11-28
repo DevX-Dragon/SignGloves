@@ -81,6 +81,7 @@ Three boards, all powered by the same 30-pin ESP32 DevKit module.
 
 Each flex sensor is with a voltage divider with a 10k resistor, and the MCP3008 reads the midpoint, Bend the finger, resistance goes up, the reading goes up.
 
+
 ## 3D Printed Cases
 
 Each unit has a base and a cover, printed in two parts. The glove cases sits on the back of each hand, the central box lives on a desk.
@@ -108,6 +109,22 @@ You can modify them [here](https://www.tinkercad.com/things/eDGJXiWOXsm-signglov
 
 Designed in KiCad. All source files are in [KiCAD Source Files](<SignGloves KiCad>)
 
+### Schematics
+<table>
+  <tr>
+    <th align="center">Left glove</th><th align="center">Right glove</th><th align="center">Central box</th>
+  </tr>
+  <tr>
+    <td><img src="images/schematics_left.png" alt="Left glove schematics, 3D"></td>
+    <td><img src="images/schematics_right.png" alt="Right glove schematics, 3D"></td>
+    <td><img src="images/schematics_central.png" alt="Central box schematics, 3D"></td>
+  </tr>
+</table>
+
+### PCB
+<td><img src="images/pcb.png" alt="Left glove schematics, 3D"></td>
+
+### 3D View
 <table>
   <tr>
     <th align="center">Left glove</th><th align="center">Right glove</th><th align="center">Central box</th>
