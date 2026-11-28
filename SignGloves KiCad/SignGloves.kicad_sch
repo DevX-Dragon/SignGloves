@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ff644cca-a6b1-44cf-8b5a-7b7b5daff7e5")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 66.04 115.57)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "35ebade5-b1b1-4c7a-b471-c9111652482c")
+		(property "Sheetname" "Right Hand"
+			(at 66.04 114.8584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "righthand.kicad_sch"
+			(at 66.04 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignGloves"
+				(path "/ff644cca-a6b1-44cf-8b5a-7b7b5daff7e5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 115.57)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "37d75d44-082d-4771-948f-bd34a1072c13")
+		(property "Sheetname" "Central"
+			(at 101.6 114.8584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "central.kicad_sch"
+			(at 101.6 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignGloves"
+				(path "/ff644cca-a6b1-44cf-8b5a-7b7b5daff7e5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.08 115.57)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6deb2ac6-15cd-47d1-92e0-22ddcec4c667")
+		(property "Sheetname" "charger"
+			(at 132.08 114.8584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chargingbox.kicad_sch"
+			(at 132.08 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignGloves"
+				(path "/ff644cca-a6b1-44cf-8b5a-7b7b5daff7e5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.83 115.57)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f6f60f46-a767-4454-8ae4-3028f39b3ad2")
+		(property "Sheetname" "Left Hand"
+			(at 36.83 114.8584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "left-hand.kicad_sch"
+			(at 36.83 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SignGloves"
+				(path "/ff644cca-a6b1-44cf-8b5a-7b7b5daff7e5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
