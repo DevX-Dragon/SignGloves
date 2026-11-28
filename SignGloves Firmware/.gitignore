@@ -1,0 +1,5 @@
+.pio/
+src/hub/secrets.h
+__pycache__/
+*.bin
+dataset.csv
