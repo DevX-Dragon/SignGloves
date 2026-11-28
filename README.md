@@ -102,6 +102,7 @@ Each unit has a base and a cover, printed in two parts. The glove cases sits on 
 </table>
 
 The STL files are in [3D Models](<SignGloves Case>)
+You can modify them [here](https://www.tinkercad.com/things/eDGJXiWOXsm-signgloves)
 
 ## PCBs
 
